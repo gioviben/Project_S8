@@ -6,4 +6,7 @@
 *.pdf
 *.zip
 /OUT/
-/dataset/
+/dataset*/
+Conseils.docx
+.vscode/
+venv/
